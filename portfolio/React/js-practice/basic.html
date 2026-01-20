@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <script>
+        // const arr = [10, 20, 30, 40]
+        // arr.pop()
+        // arr.shift()
+        //arr.unshift(5)
+
+        const arr = [
+
+            { name: "dell", model: "xps", price: 100 },
+            { name: "hp", model: " victus", price: 120 },
+            { name: "apple", model: "inspiron", price: 170 },
+
+
+            { name: "dell", model: "inspiron", price: 270 },
+
+            { name: "hp", model: "envu", price: 570 },
+            { name: "hp", model: "pro", price: 1170 },
+
+
+
+        ]
+        // const x = arr.find(item => item.price === 120)
+
+        //               👇 single value
+        // const x = arr.find(item => item.name === "apple")
+        //             👇returen array
+        // const x = arr.filter(item => item.name >  150 && item.prise<200)
+        // const x = arr.filter(item => item.name === "apple" && item.price < 500)
+        // const x = arr.filter(item => (item.name === "dell" || item.name === "hp") && item.prise > 150)
+        // const x = arr.filter(item => item.name !== "apple")
+        // console.log(x)
+
+
+        // DATA TRANSAFORM
+
+        // const x = arr.map(item => {
+        //     return {
+        //         ...item, price: item.price + 50
+        //     }
+        // })
+        // console.log(x);
+        const x = arr.map(item => {
+            return `<h1>${item.name}</h1><p>${item.price}</p>`
+
+
+        })
+        console.log(x);
+
+    </script>
+
+</body>
+
+</html>

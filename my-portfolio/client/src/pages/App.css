@@ -1,0 +1,23 @@
+.app-background {
+    position: relative;
+    min-height: 100vh;
+    overflow: hidden;
+}
+
+.app-background::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: url('../assets/Bg3.jpg') center/cover no-repeat;
+    opacity: 0.8;
+    z-index: 0;
+}
+
+.app-content {
+    position: relative;
+    z-index: 1;
+    min-height: 100vh;
+    background: rgba(0, 0, 0, 0.5);
+    /* optional: dark overlay for readability */
+    color: white;
+}
